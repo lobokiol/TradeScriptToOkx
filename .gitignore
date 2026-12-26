@@ -1,0 +1,14 @@
+# Local config with API keys / webhooks (copy from bot_config.example.json)
+bot_config.json
+
+# Runtime state & logs
+bot_state.json
+bot_run.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env

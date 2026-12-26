@@ -1,0 +1,31 @@
+{
+  "mode": "NOTIFY_ONLY",
+  "_mode_help": "NOTIFY_ONLY=仅计算并推送提醒(默认最安全) | PAPER=OKX模拟盘自动下单 | LIVE=OKX实盘自动下单",
+  "inst_id": "BTC-USDT-SWAP",
+  "td_mode": "cross",
+  "leverage": 3,
+  "base_notional_mult": 1.0,
+  "roll_step_pct": 0.15,
+  "roll_add_mult": 0.5,
+  "_roll_add_help": "0.5=轻滚仓(推荐,最高实际杠杆~1.6x) | 0.8=重滚仓(最高实际杠杆~2.1x)",
+  "max_layers": 3,
+  "max_total_leverage": 2.5,
+  "exchange_hard_sl_pct": 0.18,
+  "_hard_sl_help": "每次开仓/加仓后自动在OKX服务器端挂全仓条件止损单(默认低于持仓均价18%,标记价格触发,防服务器宕机失联被清算;设为0则关闭)",
+  "auto_earn": false,
+  "_auto_earn_help": "true=空仓时自动将闲置USDT划转至资金账户并申购OKX简单赚币,开仓前自动赎回划回交易账户(需在实盘验证API权限)",
+  "virtual_equity_usdt": 10000.0,
+  "proxy_url": "",
+  "okx": {
+    "api_key": "",
+    "secret_key": "",
+    "passphrase": ""
+  },
+  "notify": {
+    "feishu_webhook": "",
+    "wecom_webhook": "",
+    "serverchan_sendkey": "",
+    "telegram_bot_token": "",
+    "telegram_chat_id": ""
+  }
+}
